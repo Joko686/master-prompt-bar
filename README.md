@@ -1,5 +1,7 @@
 # master-prompt-bar
 
+**Deutsch:** [Einfache Anleitung zum Installieren](ANLEITUNG.md)
+
 A Claude Code mod that adds one bar above the prompt box, in the terminal and in the Desktop app:
 
 ```
@@ -15,6 +17,8 @@ The bar only reads Claude Code's own numbers (`$.session.usage()`): it makes no 
 Figures Claude Code has not reported yet show as `–` (context before the first reply; the 5h/7d limits off a Claude subscription).
 
 ## Install
+
+You need [Git](https://git-scm.com/downloads) installed: Claude Code uses it to fetch the mod.
 
 From a shell:
 
@@ -53,3 +57,7 @@ claude plugin uninstall master-prompt-bar
 ```powershell
 claude plugin test "C:\path\to\master-prompt-bar"
 ```
+
+## License
+
+[MIT](LICENSE)

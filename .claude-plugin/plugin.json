@@ -1,6 +1,7 @@
 {
   "name": "master-prompt-bar",
   "version": "0.1.0",
+  "license": "MIT",
   "description": "A bar above the prompt: context and usage-limit rings, prompt-cache countdown, and a Master prompt button that rewrites your draft.",
   "types": "./types/index.d.ts"
 }
